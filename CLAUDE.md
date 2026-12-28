@@ -52,7 +52,6 @@ sections/            # Markdown drafts of each section (01–11), used as refere
 
 ## Current State / Active Work
 
-- `rebuttal_plan.md` — reviewer feedback with 6 actionable directions; priority is **experiments (Option 1) + EQF quantification (Option 2)**
 - Figures 1 and 9 use TikZ (in `content_fixed.tex`); others are PNG files in `figures/`
 - The `sections/*.md` files are working notes / markdown drafts; they do not get compiled
 

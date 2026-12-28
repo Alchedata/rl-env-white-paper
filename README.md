@@ -12,7 +12,6 @@ The paper surveys the environment layer for agentic AI training, including POMDP
 - `references.bib`: Bibliography database.
 - `figures/`: Paper figures and figure notes.
 - `sections/`: Section-by-section Markdown drafts and working notes.
-- `rebuttal_plan.md`: Reviewer feedback and revision plan.
 - `CLAUDE.md`: Repository-specific working guidance.
 
 ## Build
